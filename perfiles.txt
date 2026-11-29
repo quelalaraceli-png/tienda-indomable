@@ -5,3 +5,4 @@ admin|tdecu1n!mzng4ts,contraseña|fénix
 admin|j6i1k5r|joshua
 admin|brunogricetti|bruno grisetti 20
 admin|acsecibilidad,ydesarrollo|masterplujin
+admin|sebasmotorola|accesibilidad tecnológica

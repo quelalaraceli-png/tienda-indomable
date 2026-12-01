@@ -1,5 +1,4 @@
 superadmin|mateo2026master_user_k20|Mateo Guamán
-admin|12345678|catriel
 admin|1995|El tecnológico del futuro.
 admin|tdecu1n!mzng4ts,contraseña|fénix
 admin|j6i1k5r|joshua

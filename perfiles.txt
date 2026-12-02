@@ -6,4 +6,3 @@ admin|brunogricetti|bruno grisetti 20
 admin|acsecibilidad,ydesarrollo|masterplujin
 admin|midiosa|tracaz
 admin|20262026|Luis Santiak
-admin|h|j
